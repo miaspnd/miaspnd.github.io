@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos Capilares</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            color: #333;
+        }
+
+        :root {
+            --rosa: #f7c6d6;
+            --dorado: #d4af37;
+            --blanco: #ffffff;
+        }
+
+        header {
+            background: var(--rosa);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid var(--dorado);
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--dorado);
+            font-weight: bold;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #444;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: var(--dorado);
+        }
+
+        .hero {
+            background: linear-gradient(to right, var(--rosa), var(--dorado));
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            margin: 0 0 10px;
+            font-size: 36px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .productos {
+            padding: 60px 20px;
+        }
+
+        .productos h2 {
+            text-align: center;
+            color: var(--dorado);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .item {
+            background: var(--rosa);
+            border: 2px solid var(--dorado);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .servicios {
+            padding: 60px 20px;
+            background: var(--blanco);
+        }
+
+        .servicios h2 {
+            text-align: center;
+            color: var(--dorado);
+        }
+
+        .blog {
+            padding: 60px 20px;
+            background: var(--rosa);
+        }
+
+        .blog h2 {
+            text-align: center;
+            color: var(--dorado);
+        }
+
+        .contacto {
+            padding: 60px 20px;
+            background: var(--blanco);
+        }
+
+        .contacto h2 {
+            text-align: center;
+            color: var(--dorado);
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        form input, textarea {
+            margin: 10px 0;
+            padding: 10px;
+            border: 2px solid var(--rosa);
+        }
+
+        form button {
+            padding: 10px;
+            background: var(--dorado);
+            border: none;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+        }
+
+        form button:hover {
+            background: #c79b30;
+        }
+
+        footer {
+            background: var(--rosa);
+            padding: 20px;
+            text-align: center;
+            border-top: 3px solid var(--dorado);
+        }
+
+        .social a {
+            margin: 0 10px;
+            color: var(--dorado);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .social a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Productos Capilares</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#blog">Blog</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>La belleza empieza con tu cabello</h2>
+        <p>Cuidado profesional para un brillo auténtico</p>
+    </section>
+
+    <section id="productos" class="productos">
+        <h2>Productos</h2>
+        <div class="grid">
+            <div class="item">
+                <img src="https://via.placeholder.com/300" alt="Mascarilla">
+                <p>Mascarilla Capilar</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/300" alt="Crema">
+                <p>Crema</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/300" alt="Acondicionador">
+                <p>Acondicionador</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/300" alt="Shampoo">
+                <p>Shampoo</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/300" alt="Aceite">
+                <p>Aceite de Cabello</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/300" alt="Protector térmico">
+                <p>Protector Térmico</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <h2>Servicios</h2>
+        <p style="text-align:center;">Tratamientos, asesorías, cuidados personalizados...</p>
+    </section>
+
+    <section id="blog" class="blog">
+        <h2>Blog</h2>
+        <p style="text-align:center;">Consejos para el cuidado del cabello, tendencias, tips...</p>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo electrónico">
+            <textarea placeholder="Mensaje"></textarea>
+            <button>Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Redes sociales</p>
+        <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+        </div>
+        <p>Derechos reservados</p>
+    </footer>
+
+</body>
+</html>
